@@ -11,7 +11,7 @@ export const profile = {
     "Front-End Developer building fast, responsive and pixel-perfect web applications with React.js, Next.js, TypeScript, Tailwind CSS, Node.js and MongoDB. My 12+ years in photo retouching gave me a sharp eye for design and detail.",
   photo: "/images/rokon.jpg",
   roles: ["Front-End Developer", "React & Next.js Developer", "Full Stack Web Developer"],
-  stats: [["4", "Web Projects"], ["9+", "Technologies"], ["12+", "Years in Visual Design"]] as [string, string][],
+  stats: [["100+", "Web Projects"], ["9+", "Technologies"], ["12+", "Years in Visual Design"]] as [string, string][],
   resumeUrl: "/Rokon_Sarker_Resume.pdf", // public/ ফোল্ডারে এই নামে PDF রাখুন
   email: "odesk.rokon@gmail.com",
   phone: "+8801743928670",

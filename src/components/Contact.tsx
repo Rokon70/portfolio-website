@@ -17,8 +17,8 @@ export default function Contact() {
           <div className="absolute -left-16 -top-16 h-56 w-56 animate-blob rounded-full bg-white/20 blur-3xl" />
           <div className="absolute -bottom-20 -right-10 h-64 w-64 animate-blob rounded-full bg-black/20 blur-3xl [animation-delay:-6s]" />
           <div className="relative">
-            <p className="eyebrow !border-white/30 !bg-white/15 !text-white">08 · Contact</p>
-            <h2 className="heading mx-auto w-fit !text-white">Have a project in mind?<br className="hidden sm:block" /> Let’s build it together.</h2>
+            <p className="eyebrow !mb-6 !border-white/30 !bg-white/15 !text-white">08 · Contact</p>
+            <h2 className="heading mx-auto w-fit !leading-[1.16] !text-white">Have a project in mind?<br className="hidden sm:block" /> Let’s build it together.</h2>
             <p className="mx-auto mt-3 max-w-xl opacity-90">I’m open to freelance projects and full-time opportunities. Send a message and I’ll reply within a day.</p>
           </div>
         </div>
